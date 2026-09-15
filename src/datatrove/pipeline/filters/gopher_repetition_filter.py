@@ -143,8 +143,8 @@ class GopherRepetitionFilter(BaseFilter):
             if not n_grams:
                 continue
             top_char_length, count = find_top_duplicate(n_grams)
-            if count <= 1:
-                continue
+            # if count <= 1:
+            #     continue
             ratio = top_char_length / len(text)
             thresholds[f"top_{n}_gram"] = ratio
             if ratio > n_frac:

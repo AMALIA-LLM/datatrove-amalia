@@ -629,25 +629,6 @@ You could also inherit from [`BaseExtractor`](src/datatrove/pipeline/extractors/
 `BaseDiskReader`](src/datatrove/pipeline/readers/base.py), or [
 `DiskWriter`](src/datatrove/pipeline/writers/disk_base.py).
 
-## Contributing
-
-```bash
-git clone git@github.com:huggingface/datatrove.git && cd datatrove
-pip install -e ".[dev]"
-```
-
-Install pre-commit code style hooks:
-
-```bash
-pre-commit install
-```
-
-Run the tests:
-
-```bash
-pytest -sv ./tests/
-```
-
 ## Citation
 
 ```bibtex
@@ -658,6 +639,16 @@ pytest -sv ./tests/
   publisher = {GitHub},
   journal = {GitHub repository},
   url = {https://github.com/huggingface/datatrove}
+}
+
+@misc{vinagre2026fineptptwebhighquality,
+      title={Fine PT-PT Web: A High-Quality 41 Billion Tokens Data Collection of the European Portuguese Web}, 
+      author={Gonçalo Vinagre and Rui Pedro Guerra and Pedro Gomes and Miguel Moura Ramos and Duarte Miguel Alves and Afonso Simplício and Diogo Tavares and David Semedo and Daniel Gomes and João Magalhães},
+      year={2026},
+      eprint={2609.07699},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2609.07699}, 
 }
 
 @misc{simplicio2026amaliatechnicalreportfully,
